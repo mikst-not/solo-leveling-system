@@ -1,0 +1,8 @@
+{
+  "name": "solo-leveling-system",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^10.4.2"
+  }
+}
